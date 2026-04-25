@@ -4,17 +4,7 @@
             "outputFile": "com.example.medisync.app-mergeDebugResources-36:/values-pt/values-pt.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\9419b04a4e812bf2844a7128c59a7da6\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-pt\\values-pt.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,164",
-                        "endColumns": "108,121",
-                        "endOffsets": "159,281"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\b428fd338c664d2e8e532c48796a4c9a\\transformed\\browser-1.4.0\\res\\values-pt\\values-pt.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\73e7cd3ed832df2634f197c46c39a795\\transformed\\browser-1.4.0\\res\\values-pt\\values-pt.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",
@@ -31,7 +21,17 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\c4c8a0be329847466c957f751d9a15fb\\transformed\\core-1.13.1\\res\\values-pt\\values-pt.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\1d108bb57b18a64bd583c4968c08ad78\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-pt\\values-pt.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,164",
+                        "endColumns": "108,121",
+                        "endOffsets": "159,281"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\4273902b5a1e776a713af554f0a43a7f\\transformed\\core-1.13.1\\res\\values-pt\\values-pt.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

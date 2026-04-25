@@ -4,24 +4,34 @@
             "outputFile": "com.example.medisync.app-mergeDebugResources-36:/values-bn/values-bn.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\1f9a837a321be8db9875210d5a2e4389\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-bn\\values.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\1d108bb57b18a64bd583c4968c08ad78\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-bn\\values-bn.xml",
                     "from": {
-                        "startLines": "4",
-                        "startColumns": "0",
-                        "startOffsets": "195",
-                        "endColumns": "147",
-                        "endOffsets": "342"
-                    },
-                    "to": {
-                        "startLines": "19",
-                        "startColumns": "4",
-                        "startOffsets": "1991",
-                        "endColumns": "151",
-                        "endOffsets": "2138"
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,169",
+                        "endColumns": "113,111",
+                        "endOffsets": "164,276"
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\b428fd338c664d2e8e532c48796a4c9a\\transformed\\browser-1.4.0\\res\\values-bn\\values-bn.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\4273902b5a1e776a713af554f0a43a7f\\transformed\\core-1.13.1\\res\\values-bn\\values-bn.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,154,256,358,461,562,664,784",
+                        "endColumns": "98,101,101,102,100,101,119,100",
+                        "endOffsets": "149,251,353,456,557,659,779,880"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7,8,9,10,33",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "281,380,482,584,687,788,890,3600",
+                        "endColumns": "98,101,101,102,100,101,119,100",
+                        "endOffsets": "375,477,579,682,783,885,1005,3696"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\73e7cd3ed832df2634f197c46c39a795\\transformed\\browser-1.4.0\\res\\values-bn\\values-bn.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",
@@ -38,17 +48,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\9419b04a4e812bf2844a7128c59a7da6\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-bn\\values-bn.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,169",
-                        "endColumns": "113,111",
-                        "endOffsets": "164,276"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\ce3848c271048df47a5cb35971502f12\\transformed\\jetified-play-services-base-18.1.0\\res\\values-bn\\values.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\b12002666f4e75b630e34fdfb36963fc\\transformed\\jetified-play-services-base-18.1.0\\res\\values-bn\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
@@ -65,20 +65,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\c4c8a0be329847466c957f751d9a15fb\\transformed\\core-1.13.1\\res\\values-bn\\values-bn.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\b11159a37988cf3f67fd00ca1a68bbc9\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-bn\\values.xml",
                     "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,154,256,358,461,562,664,784",
-                        "endColumns": "98,101,101,102,100,101,119,100",
-                        "endOffsets": "149,251,353,456,557,659,779,880"
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "147",
+                        "endOffsets": "342"
                     },
                     "to": {
-                        "startLines": "4,5,6,7,8,9,10,33",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "281,380,482,584,687,788,890,3600",
-                        "endColumns": "98,101,101,102,100,101,119,100",
-                        "endOffsets": "375,477,579,682,783,885,1005,3696"
+                        "startLines": "19",
+                        "startColumns": "4",
+                        "startOffsets": "1991",
+                        "endColumns": "151",
+                        "endOffsets": "2138"
                     }
                 }
             ]

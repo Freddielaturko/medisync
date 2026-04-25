@@ -4,26 +4,7 @@
             "outputFile": "com.example.medisync.app-mergeDebugResources-36:/values-v21/values-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\21b1ad18a17df0528fb00b5d263272c3\\transformed\\media-1.1.0\\res\\values-v21\\values-v21.xml",
-                    "from": {
-                        "startLines": "2,5,8,11",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "55,223,386,554",
-                        "endLines": "4,7,10,13",
-                        "endColumns": "12,12,12,12",
-                        "endOffsets": "218,381,549,716"
-                    },
-                    "to": {
-                        "startLines": "8,11,15,19",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "610,778,1067,1363",
-                        "endLines": "10,13,17,21",
-                        "endColumns": "12,12,12,12",
-                        "endOffsets": "773,936,1230,1525"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\8e45464bf98be60a4373095c115c0865\\transformed\\jetified-credentials-play-services-auth-1.2.0-rc01\\res\\values-v21\\values-v21.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\0c1789c1b5e5031de7a7beb63fbdaf5d\\transformed\\jetified-credentials-play-services-auth-1.2.0-rc01\\res\\values-v21\\values-v21.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -42,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\c4c8a0be329847466c957f751d9a15fb\\transformed\\core-1.13.1\\res\\values-v21\\values-v21.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\4273902b5a1e776a713af554f0a43a7f\\transformed\\core-1.13.1\\res\\values-v21\\values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4",
@@ -58,6 +39,25 @@
                         "endLines": "2,3,4,5,6,7,14,18,32,37",
                         "endColumns": "117,63,66,63,115,125,125,127,12,12",
                         "endOffsets": "168,232,299,363,479,605,1062,1358,2190,2542"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\ca676e509bfb3e3aa5d9196313843820\\transformed\\media-1.1.0\\res\\values-v21\\values-v21.xml",
+                    "from": {
+                        "startLines": "2,5,8,11",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,223,386,554",
+                        "endLines": "4,7,10,13",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "218,381,549,716"
+                    },
+                    "to": {
+                        "startLines": "8,11,15,19",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "610,778,1067,1363",
+                        "endLines": "10,13,17,21",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "773,936,1230,1525"
                     }
                 }
             ]

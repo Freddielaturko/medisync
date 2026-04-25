@@ -4,51 +4,7 @@
             "outputFile": "com.example.medisync.app-mergeDebugResources-36:/values-de/values-de.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\9419b04a4e812bf2844a7128c59a7da6\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-de\\values-de.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,167",
-                        "endColumns": "111,113",
-                        "endOffsets": "162,276"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\b428fd338c664d2e8e532c48796a4c9a\\transformed\\browser-1.4.0\\res\\values-de\\values-de.xml",
-                    "from": {
-                        "startLines": "2,3,4,5",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "55,159,260,371",
-                        "endColumns": "103,100,110,99",
-                        "endOffsets": "154,255,366,466"
-                    },
-                    "to": {
-                        "startLines": "29,30,31,32",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "3363,3467,3568,3679",
-                        "endColumns": "103,100,110,99",
-                        "endOffsets": "3462,3563,3674,3774"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\c4c8a0be329847466c957f751d9a15fb\\transformed\\core-1.13.1\\res\\values-de\\values-de.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,153,255,355,455,563,668,786",
-                        "endColumns": "97,101,99,99,107,104,117,100",
-                        "endOffsets": "148,250,350,450,558,663,781,882"
-                    },
-                    "to": {
-                        "startLines": "4,5,6,7,8,9,10,33",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "281,379,481,581,681,789,894,3779",
-                        "endColumns": "97,101,99,99,107,104,117,100",
-                        "endOffsets": "374,476,576,676,784,889,1007,3875"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\1f9a837a321be8db9875210d5a2e4389\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-de\\values.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\b11159a37988cf3f67fd00ca1a68bbc9\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-de\\values.xml",
                     "from": {
                         "startLines": "4",
                         "startColumns": "0",
@@ -65,7 +21,34 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\ce3848c271048df47a5cb35971502f12\\transformed\\jetified-play-services-base-18.1.0\\res\\values-de\\values.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\73e7cd3ed832df2634f197c46c39a795\\transformed\\browser-1.4.0\\res\\values-de\\values-de.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,159,260,371",
+                        "endColumns": "103,100,110,99",
+                        "endOffsets": "154,255,366,466"
+                    },
+                    "to": {
+                        "startLines": "29,30,31,32",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "3363,3467,3568,3679",
+                        "endColumns": "103,100,110,99",
+                        "endOffsets": "3462,3563,3674,3774"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\1d108bb57b18a64bd583c4968c08ad78\\transformed\\jetified-credentials-1.2.0-rc01\\res\\values-de\\values-de.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,167",
+                        "endColumns": "111,113",
+                        "endOffsets": "162,276"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\b12002666f4e75b630e34fdfb36963fc\\transformed\\jetified-play-services-base-18.1.0\\res\\values-de\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
@@ -79,6 +62,23 @@
                         "startOffsets": "1012,1121,1285,1413,1525,1703,1834,1955,2219,2399,2511,2680,2811,2973,3149,3220,3283",
                         "endColumns": "108,163,127,111,177,130,120,118,179,111,168,130,161,175,70,62,79",
                         "endOffsets": "1116,1280,1408,1520,1698,1829,1950,2069,2394,2506,2675,2806,2968,3144,3215,3278,3358"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\4273902b5a1e776a713af554f0a43a7f\\transformed\\core-1.13.1\\res\\values-de\\values-de.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,153,255,355,455,563,668,786",
+                        "endColumns": "97,101,99,99,107,104,117,100",
+                        "endOffsets": "148,250,350,450,558,663,781,882"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7,8,9,10,33",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "281,379,481,581,681,789,894,3779",
+                        "endColumns": "97,101,99,99,107,104,117,100",
+                        "endOffsets": "374,476,576,676,784,889,1007,3875"
                     }
                 }
             ]

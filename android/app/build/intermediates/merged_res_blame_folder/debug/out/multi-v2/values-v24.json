@@ -4,7 +4,7 @@
             "outputFile": "com.example.medisync.app-mergeDebugResources-36:/values-v24/values-v24.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-3\\21b1ad18a17df0528fb00b5d263272c3\\transformed\\media-1.1.0\\res\\values-v24\\values-v24.xml",
+                    "source": "C:\\Users\\mert\\.gradle\\caches\\transforms-4\\ca676e509bfb3e3aa5d9196313843820\\transformed\\media-1.1.0\\res\\values-v24\\values-v24.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

@@ -4,6 +4,7 @@ import '../../providers/auth_provider.dart';
 import '../../providers/medication_provider.dart';
 import '../../core/app_colors.dart';
 import '../medications/add_medication_screen.dart';
+import '../reports/report_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -30,11 +31,18 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         title: const Text('MediSync'),
         actions: [
-          IconButton(
-            icon: const Icon(Icons.logout),
-            onPressed: () => context.read<AuthProvider>().logout(),
-          ),
-        ],
+        IconButton(
+          icon: const Icon(Icons.bar_chart),
+          onPressed: () => Navigator.push(
+           context,
+          MaterialPageRoute(builder: (_) => const ReportScreen()),
+    ),
+  ),
+  IconButton(
+    icon: const Icon(Icons.logout),
+    onPressed: () => context.read<AuthProvider>().logout(),
+  ),
+],
       ),
       body: SafeArea(
         child: Padding(
